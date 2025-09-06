@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #007B82;
+  --color-secondary: #009CA6;
+  --color-accent-gradient: linear-gradient(90deg, #009CA6, #B2F4F0);
+  --color-bg: #F5F6FA;
+  --color-text-primary: #212121;
+  --color-text-secondary: #555555;
+  --color-card: #FFFFFF;
+  --color-border: #E5E7EB;
+}
+
+.dark {
+  --color-primary: #00C6C0;
+  --color-secondary: #80E9E4;
+  --color-accent-gradient: linear-gradient(90deg, #007B82, #009CA6);
+  --color-bg: #121212;
+  --color-text-primary: #E0E0E0;
+  --color-text-secondary: #A1A1A1;
+  --color-card: #1E1E1E;
+  --color-border: #2C2C2C;
+}
